@@ -3,7 +3,7 @@ These are the unique NBT-tags of a Flask of Life. These tags are case-sensitive.
 | **Tag** | **What does it change?** | **Default Value** | **Notes** |
 |-------------|-------------|-------------|-------------|
 sprite | Sprite of the item. | | Check flask_healing.json for an example. 
-animation | Use animation of the item | 4 | 0 = Drink, 1 = Eat, 2 = Bow, 3 = Block, Anything else = None |
+animation | Use animation of the item | 0 | 0 = Drink, 1 = Eat, 2 = Bow, 3 = Block, Anything else = None |
 useTime | Use time of the item in ticks. | 32 | 1 is instant
 durability | Number of uses before the flask is empty. |5 | Lower than 1 = infinite uses
 healing | Amount of healing for the player | 8 | Can be negative
