@@ -10,8 +10,8 @@ healingPercent | Percent max health healed for the player | | Can be negative
 mana | Amount of mana restored to EBWizardry equipment | | Requires Electroblob's Wizardry. Works like a Mana Flask. Can be negative
 feathers | Amount of feathers/stamina restored to the Elenai Dodge 2 stamina bar. | | Required Elenai Dodge 2. Can be negative
 potion | Potion effect to apply | | Value must be surrounded by quotes
-amp | Potion amp level
-duration | Potion duration in ticks | |
+amp | Potion amp level | 0
+duration | Potion duration in ticks | 100 |
 cooldown | Cooldown after use/refill |8 | Refill cooldown can be tweaked in config. Set value to 0 to disable
 refillable | Toggles the flask refill feature |true |
 breakable | Toggles the ability to use flask at 0 durability remaining |false |
