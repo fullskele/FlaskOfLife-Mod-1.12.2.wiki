@@ -12,7 +12,7 @@ feathers | Amount of feathers/stamina restored to the Elenai Dodge 2 stamina bar
 potion | Potion effect to apply | | Value must be surrounded by quotes
 amp | Potion amp level | 0
 duration | Potion duration in ticks | 100 |
-cooldown | Cooldown after use/refill |8 | Refill cooldown can be tweaked in config. Set value to 0 to disable
+cooldown | Cooldown after use/refill in ticks |8 | Refill cooldown can be tweaked in config. Set value to 0 to disable
 refillable | Toggles the flask refill feature |true |
 breakable | Toggles the ability to use flask at 0 durability remaining |false |
 healSound | Sound played after flask use | | Pitch and volume can be tweaked in config. Value must be surrounded by quotes
