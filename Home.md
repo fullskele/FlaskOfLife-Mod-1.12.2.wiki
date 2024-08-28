@@ -7,7 +7,7 @@ useTime | Use time of the item in ticks. | 32 | 1 is instant
 durability | Number of uses before the flask is empty. |5 | Lower than 1 = infinite uses
 healing | Amount of healing for the player | 8 | Can be negative
 healingPercent | Percent max health healed for the player | | Can be negative
-mana | Amount of mana restored to EBWizardry equipment | | Requires Electroblob's Wizardry. Works like a Mana Flask. Can be negative
+mana | Amount of mana restored to EBWizardry equipment | | Requires Electroblob's Wizardry. Works like right-clicking a Mana Flask. Can be negative
 feathers | Amount of feathers/stamina restored to the Elenai Dodge 2 stamina bar. | | Required Elenai Dodge 2. Can be negative
 potion | Potion effect to apply | | Value must be surrounded by quotes
 amp | Potion amp level | 0
